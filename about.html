@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,15 +10,14 @@
     <link rel="stylesheet" href="assets/css/dark-mode.css">
     <link rel="stylesheet" href="assets/css/rtl.css">
 </head>
+
 <body>
 
     <nav class="navbar">
         <div class="container">
             <a href="index.html" class="nav-brand">
-                <div class="nav-brand-icon">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 2px;"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
-                </div>
-                <span>Nurse</span>
+                <img src="assets/images/logo.png" alt="NursePrep Logo" class="nav-brand-img">
+                <span>Nurse<span class="brand-accent">Prep</span></span>
             </a>
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
@@ -29,10 +29,17 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
             <div class="nav-actions">
-                <button id="themeToggle" class="action-icon" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">🌙</button>
+                <button id="themeToggle" class="action-icon" aria-label="Toggle Dark Mode"
+                    title="Toggle Dark Mode">🌙</button>
                 <button id="rtlToggle" class="action-icon" aria-label="Toggle RTL" title="Toggle RTL">⇄</button>
                 <a href="dashboard.html" class="action-icon" aria-label="Dashboard" title="Dashboard">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="7" height="9" x="3" y="3" rx="1" />
+                        <rect width="7" height="5" x="14" y="3" rx="1" />
+                        <rect width="7" height="9" x="14" y="12" rx="1" />
+                        <rect width="7" height="5" x="3" y="16" rx="1" />
+                    </svg>
                 </a>
                 <a href="login.html" class="btn btn-primary" style="height: 44px; padding: 0 20px;">Login</a>
                 <button class="mobile-menu-toggle action-icon" aria-label="Toggle Menu">☰</button>
@@ -40,10 +47,24 @@
         </div>
     </nav>
 
-    <section style="padding-top: 160px; padding-bottom: 60px;">
+    <!-- Hero Banner with Background Image -->
+    <section class="page-hero"
+        style="background-image: url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=80');">
+        <div class="page-hero-overlay"></div>
         <div class="container text-center fade-up">
-            <h1>Our Origin</h1>
-            <p class="subheading" style="max-width: 600px; margin: 0 auto;">Founded to eliminate nursing board test anxiety and support graduates with analytics.</p>
+            <div class="badge-premium">
+                <div class="badge-pulse"></div>
+                Empowering Future Healthcare
+            </div>
+            <h1>Our Origin & <span class="text-highlight">Clinical Mission</span></h1>
+            <p class="subheading">Founded by MSN educators to eliminate nursing board test anxiety, bridge clinical
+                knowledge gaps, and empower graduates with data-driven prep analytics.</p>
+            
+            <div class="page-hero-visual">
+                <div class="hero-image-card">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=80" alt="About NursePrep" class="img-cover">
+                </div>
+            </div>
         </div>
     </section>
 
@@ -52,20 +73,27 @@
         <div class="container">
             <div class="grid-2 tab-stack image-first" style="align-items: center;">
                 <div class="fade-up">
-                    <img src="https://media.istockphoto.com/id/2174373950/photo/medical-team-interacting-around-a-laptop.jpg?s=612x612&w=0&k=20&c=tigeOlGEL5R0TVT19YOAKThD4zA3x0JzwL5HqNrTZPI=" alt="Our Mission" class="mission-img" style="border-radius: 24px; width: 100%;">
+                    <img src="https://media.istockphoto.com/id/2174373950/photo/medical-team-interacting-around-a-laptop.jpg?s=612x612&w=0&k=20&c=tigeOlGEL5R0TVT19YOAKThD4zA3x0JzwL5HqNrTZPI="
+                        alt="Our Mission" class="mission-img" style="border-radius: 24px; width: 100%;">
                 </div>
                 <div class="fade-up" style="transition-delay: 0.2s;">
                     <h2>Mission & Values</h2>
                     <p class="subheading">Bridging the gap between nursing knowledge and board-day confidence.</p>
-                    <p style="color: var(--text-secondary); margin-bottom: 24px;">We believe licensing exam success belongs to every dedicated nursing graduate. Our mission is to combine hospital-grade clinical knowledge reviews with predictive analytics and cognitive stress-relief plans.</p>
+                    <p style="color: var(--text-secondary); margin-bottom: 24px;">We believe licensing exam success
+                        belongs to every dedicated nursing graduate. Our mission is to combine hospital-grade clinical
+                        knowledge reviews with predictive analytics and cognitive stress-relief plans.</p>
                     <ul style="list-style: none;">
-                        <li style="margin-bottom: 16px; padding: 16px; background: var(--card-bg); border-radius: 12px; border: 1px solid var(--border-color);">
+                        <li
+                            style="margin-bottom: 16px; padding: 16px; background: var(--card-bg); border-radius: 12px; border: 1px solid var(--border-color);">
                             <h4 style="margin-bottom: 8px;">Student-First Pedagogy</h4>
-                            <p style="color: var(--text-secondary); font-size: 14px;">Structuring practice questions and rationales to reduce cognitive strain.</p>
+                            <p style="color: var(--text-secondary); font-size: 14px;">Structuring practice questions and
+                                rationales to reduce cognitive strain.</p>
                         </li>
-                        <li style="margin-bottom: 16px; padding: 16px; background: var(--card-bg); border-radius: 12px; border: 1px solid var(--border-color);">
+                        <li
+                            style="margin-bottom: 16px; padding: 16px; background: var(--card-bg); border-radius: 12px; border: 1px solid var(--border-color);">
                             <h4 style="margin-bottom: 8px;">Syllabus Fidelity</h4>
-                            <p style="color: var(--text-secondary); font-size: 14px;">Mapping all adaptive drills directly to the latest NCSBN client need specifications.</p>
+                            <p style="color: var(--text-secondary); font-size: 14px;">Mapping all adaptive drills
+                                directly to the latest NCSBN client need specifications.</p>
                         </li>
                     </ul>
                 </div>
@@ -82,19 +110,24 @@
             </div>
             <div class="grid-3">
                 <div class="card">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa2x-ENs4L1156Bbu4AqbXyqEONC7-9kRhCWViOGsCLC6Z4_-J5vunnO8b&s=10" alt="Sarah Jenkins, MSN" style="margin-bottom: 24px; height: 300px; object-fit: cover;">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa2x-ENs4L1156Bbu4AqbXyqEONC7-9kRhCWViOGsCLC6Z4_-J5vunnO8b&s=10"
+                        alt="Sarah Jenkins, MSN" style="margin-bottom: 24px; height: 300px; object-fit: cover;">
                     <h3 style="font-size: 20px;">Sarah Jenkins, MSN, RN</h3>
                     <p style="color: var(--primary-accent); margin-bottom: 16px;">Head of NCLEX-RN Curriculum</p>
-                    <p class="card-text">15+ years of nursing education experience, specializing in Next-Gen case reviews.</p>
+                    <p class="card-text">15+ years of nursing education experience, specializing in Next-Gen case
+                        reviews.</p>
                 </div>
                 <div class="card">
-                    <img src="https://img.lb.wbmdstatic.com/lhd/provider/3112416_b3dd4995-e5eb-40db-98a1-3d9399b90984.jpg" alt="David Chen, PharmD" style="margin-bottom: 24px; height: 300px; object-fit: cover;">
+                    <img src="https://img.lb.wbmdstatic.com/lhd/provider/3112416_b3dd4995-e5eb-40db-98a1-3d9399b90984.jpg"
+                        alt="David Chen, PharmD" style="margin-bottom: 24px; height: 300px; object-fit: cover;">
                     <h3 style="font-size: 20px;">David Chen, PharmD</h3>
                     <p style="color: var(--primary-accent); margin-bottom: 16px;">Lead Pharmacology Prep Specialist</p>
-                    <p class="card-text">Expert in drug class classifications, safe dosage calculations, and critical drills.</p>
+                    <p class="card-text">Expert in drug class classifications, safe dosage calculations, and critical
+                        drills.</p>
                 </div>
                 <div class="card">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRliOreJYs0AdxyoPlajj6fN-IuLrJ33BC_vBLtj5WmLs7aUPmntQKETlJY&s=10" alt="Elena Rodriguez, DNP" style="margin-bottom: 24px; height: 300px; object-fit: cover;">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRliOreJYs0AdxyoPlajj6fN-IuLrJ33BC_vBLtj5WmLs7aUPmntQKETlJY&s=10"
+                        alt="Elena Rodriguez, DNP" style="margin-bottom: 24px; height: 300px; object-fit: cover;">
                     <h3 style="font-size: 20px;">Elena Rodriguez, DNP, APRN</h3>
                     <p style="color: var(--primary-accent); margin-bottom: 16px;">Lead Advanced Practice Reviewer</p>
                     <p class="card-text">Overseeing NP boards preparation and clinical decision-making simulations.</p>
@@ -107,31 +140,41 @@
     <section class="premium-section" style="padding: 100px 0; background: var(--secondary-bg);">
         <div class="container fade-up">
             <div class="section-header text-center">
-                <div class="badge-premium" style="margin-bottom: 16px; margin-left: auto; margin-right: auto;">Our Standards</div>
+                <div class="badge-premium" style="margin-bottom: 16px; margin-left: auto; margin-right: auto;">Our
+                    Standards</div>
                 <h2>The Nurse Difference</h2>
-                <p class="subheading" style="max-width: 600px; margin: 0 auto;">We don't just provide practice questions; we deliver a premium test prep experience designed for absolute confidence.</p>
+                <p class="subheading" style="max-width: 600px; margin: 0 auto;">We don't just provide practice
+                    questions; we deliver a premium test prep experience designed for absolute confidence.</p>
             </div>
-            
+
             <div class="grid-4" style="gap: 32px; margin-top: 64px;">
-                <div class="card" style="text-align: center; padding: 40px 24px; border-top: 4px solid var(--primary-accent);">
+                <div class="card"
+                    style="text-align: center; padding: 40px 24px; border-top: 4px solid var(--primary-accent);">
                     <div style="font-size: 48px; margin-bottom: 24px;">🛡️</div>
                     <h3 style="font-size: 20px; margin-bottom: 16px;">Board Aligned</h3>
-                    <p style="color: var(--text-secondary); font-size: 14px; margin: 0;">Rationales and case formats thoroughly checked against official state exam schemas.</p>
+                    <p style="color: var(--text-secondary); font-size: 14px; margin: 0;">Rationales and case formats
+                        thoroughly checked against official state exam schemas.</p>
                 </div>
-                <div class="card" style="text-align: center; padding: 40px 24px; border-top: 4px solid var(--support-accent);">
+                <div class="card"
+                    style="text-align: center; padding: 40px 24px; border-top: 4px solid var(--support-accent);">
                     <div style="font-size: 48px; margin-bottom: 24px;">⏱️</div>
                     <h3 style="font-size: 20px; margin-bottom: 16px;">Continuous Support</h3>
-                    <p style="color: var(--text-secondary); font-size: 14px; margin: 0;">Our nurse educators respond to rationales and concept queries within hours.</p>
+                    <p style="color: var(--text-secondary); font-size: 14px; margin: 0;">Our nurse educators respond to
+                        rationales and concept queries within hours.</p>
                 </div>
-                <div class="card" style="text-align: center; padding: 40px 24px; border-top: 4px solid var(--highlight-accent);">
+                <div class="card"
+                    style="text-align: center; padding: 40px 24px; border-top: 4px solid var(--highlight-accent);">
                     <div style="font-size: 48px; margin-bottom: 24px;">💻</div>
                     <h3 style="font-size: 20px; margin-bottom: 16px;">Data Dashboard</h3>
-                    <p style="color: var(--text-secondary); font-size: 14px; margin: 0;">Track daily accuracy trends and flag weak categories automatically as you complete exams.</p>
+                    <p style="color: var(--text-secondary); font-size: 14px; margin: 0;">Track daily accuracy trends and
+                        flag weak categories automatically as you complete exams.</p>
                 </div>
-                <div class="card" style="text-align: center; padding: 40px 24px; border-top: 4px solid var(--secondary-accent);">
+                <div class="card"
+                    style="text-align: center; padding: 40px 24px; border-top: 4px solid var(--secondary-accent);">
                     <div style="font-size: 48px; margin-bottom: 24px;">❤️</div>
                     <h3 style="font-size: 20px; margin-bottom: 16px;">Anxiety Coaching</h3>
-                    <p style="color: var(--text-secondary); font-size: 14px; margin: 0;">Study sessions specifically match test layout timing to reduce board exam day stress.</p>
+                    <p style="color: var(--text-secondary); font-size: 14px; margin: 0;">Study sessions specifically
+                        match test layout timing to reduce board exam day stress.</p>
                 </div>
             </div>
         </div>
@@ -142,20 +185,32 @@
         <div class="container fade-up">
             <div style="display: flex; flex-wrap: wrap; justify-content: space-around; gap: 40px; text-align: center;">
                 <div>
-                    <div style="font-size: 56px; font-weight: 700; color: var(--primary-accent); line-height: 1; margin-bottom: 16px;">10k+</div>
-                    <div style="font-size: 18px; font-weight: 600; letter-spacing: 1px; color: white;">Students Served</div>
+                    <div
+                        style="font-size: 56px; font-weight: 700; color: var(--primary-accent); line-height: 1; margin-bottom: 16px;">
+                        10k+</div>
+                    <div style="font-size: 18px; font-weight: 600; letter-spacing: 1px; color: white;">Students Served
+                    </div>
                 </div>
                 <div>
-                    <div style="font-size: 56px; font-weight: 700; color: var(--support-accent); line-height: 1; margin-bottom: 16px;">98%</div>
-                    <div style="font-size: 18px; font-weight: 600; letter-spacing: 1px; color: white;">Licensing Pass Rate</div>
+                    <div
+                        style="font-size: 56px; font-weight: 700; color: var(--support-accent); line-height: 1; margin-bottom: 16px;">
+                        98%</div>
+                    <div style="font-size: 18px; font-weight: 600; letter-spacing: 1px; color: white;">Licensing Pass
+                        Rate</div>
                 </div>
                 <div>
-                    <div style="font-size: 56px; font-weight: 700; color: var(--highlight-accent); line-height: 1; margin-bottom: 16px;">100%</div>
-                    <div style="font-size: 18px; font-weight: 600; letter-spacing: 1px; color: white;">MSN & PharmD Tutors</div>
+                    <div
+                        style="font-size: 56px; font-weight: 700; color: var(--highlight-accent); line-height: 1; margin-bottom: 16px;">
+                        100%</div>
+                    <div style="font-size: 18px; font-weight: 600; letter-spacing: 1px; color: white;">MSN & PharmD
+                        Tutors</div>
                 </div>
                 <div>
-                    <div style="font-size: 56px; font-weight: 700; color: var(--secondary-accent); line-height: 1; margin-bottom: 16px;">24/7</div>
-                    <div style="font-size: 18px; font-weight: 600; letter-spacing: 1px; color: white;">Tutor Chat Availability</div>
+                    <div
+                        style="font-size: 56px; font-weight: 700; color: var(--secondary-accent); line-height: 1; margin-bottom: 16px;">
+                        24/7</div>
+                    <div style="font-size: 18px; font-weight: 600; letter-spacing: 1px; color: white;">Tutor Chat
+                        Availability</div>
                 </div>
             </div>
         </div>
@@ -167,24 +222,43 @@
             <div class="footer-top grid-4">
                 <div class="footer-widget">
                     <a href="index.html" class="nav-brand" style="margin-bottom: 24px; display: inline-flex;">
-                        <div class="nav-brand-icon">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
-                        </div>
-                        <span>Nurse</span>
+                        <img src="assets/images/logo.png" alt="NursePrep Logo" class="nav-brand-img">
+                        <span>Nurse<span class="brand-accent">Prep</span></span>
                     </a>
-                    <p style="color: var(--text-secondary); margin-bottom: 24px;">Empowering future medical professionals to conquer high-stakes licensing exams with clinical confidence.</p>
+                    <p style="color: var(--text-secondary); margin-bottom: 24px;">Empowering future medical
+                        professionals to conquer high-stakes licensing exams with clinical confidence.</p>
                     <div class="social-icons-contact" style="display: flex; gap: 12px;">
                         <a href="#" aria-label="Facebook">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
                         </a>
                         <a href="#" aria-label="Twitter">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                                </path>
+                            </svg>
                         </a>
                         <a href="#" aria-label="Instagram">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
                         </a>
                         <a href="#" aria-label="LinkedIn">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
                         </a>
                     </div>
                 </div>
@@ -223,4 +297,5 @@
 
     <script src="assets/js/main.js"></script>
 </body>
+
 </html>

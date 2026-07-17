@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,15 +10,14 @@
     <link rel="stylesheet" href="assets/css/dark-mode.css">
     <link rel="stylesheet" href="assets/css/rtl.css">
 </head>
+
 <body>
 
     <nav class="navbar">
         <div class="container">
             <a href="index.html" class="nav-brand">
-                <div class="nav-brand-icon">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 2px;"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
-                </div>
-                <span>Nurse</span>
+                <img src="assets/images/logo.png" alt="NursePrep Logo" class="nav-brand-img">
+                <span>Nurse<span class="brand-accent">Prep</span></span>
             </a>
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
@@ -29,10 +29,17 @@
                 <li><a href="contact.html" class="active">Contact</a></li>
             </ul>
             <div class="nav-actions">
-                <button id="themeToggle" class="action-icon" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">🌙</button>
+                <button id="themeToggle" class="action-icon" aria-label="Toggle Dark Mode"
+                    title="Toggle Dark Mode">🌙</button>
                 <button id="rtlToggle" class="action-icon" aria-label="Toggle RTL" title="Toggle RTL">⇄</button>
                 <a href="dashboard.html" class="action-icon" aria-label="Dashboard" title="Dashboard">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="7" height="9" x="3" y="3" rx="1" />
+                        <rect width="7" height="5" x="14" y="3" rx="1" />
+                        <rect width="7" height="9" x="14" y="12" rx="1" />
+                        <rect width="7" height="5" x="3" y="16" rx="1" />
+                    </svg>
                 </a>
                 <a href="login.html" class="btn btn-primary" style="height: 44px; padding: 0 20px;">Login</a>
                 <button class="mobile-menu-toggle action-icon" aria-label="Toggle Menu">☰</button>
@@ -40,10 +47,24 @@
         </div>
     </nav>
 
-    <section style="padding-top: 160px; padding-bottom: 60px;" class="bg-secondary">
+    <!-- Hero Banner with Background Image -->
+    <section class="page-hero"
+        style="background-image: url('https://westcoastuniversity.edu/wp-content/uploads/2026/05/WCU_ALL_Blogs_012026_1132402_BSN_NursesWeek-1024x576.jpg');">
+        <div class="page-hero-overlay"></div>
         <div class="container text-center fade-up">
-            <h1>Get in Touch</h1>
-            <p class="subheading" style="max-width: 600px; margin: 0 auto;">We are here to support your nursing and board exam preparation journey.</p>
+            <div class="badge-premium">
+                <div class="badge-pulse"></div>
+                24/7 Academic Support & Mentorship
+            </div>
+            <h1>We Are Here <span class="text-highlight">For Your Nursing Journey</span></h1>
+            <p class="subheading">Have questions about study plans, NCLEX question banks, or subscription access? Our
+                MSN educators and academic support team are standing by.</p>
+            
+            <div class="page-hero-visual">
+                <div class="hero-image-card">
+                    <img src="https://westcoastuniversity.edu/wp-content/uploads/2026/05/WCU_ALL_Blogs_012026_1132402_BSN_NursesWeek-1024x576.jpg" alt="NursePrep Contact" class="img-cover">
+                </div>
+            </div>
         </div>
     </section>
 
@@ -80,7 +101,8 @@
                         </div>
                         <div class="form-group">
                             <label>Message</label>
-                            <textarea class="form-control" rows="5" placeholder="Tell us about your testing schedule..."></textarea>
+                            <textarea class="form-control" rows="5"
+                                placeholder="Tell us about your testing schedule..."></textarea>
                         </div>
                         <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
                     </form>
@@ -92,14 +114,16 @@
                             <div style="font-size: 24px; color: var(--primary-accent);">📍</div>
                             <div>
                                 <h4>Main Campus</h4>
-                                <p style="color: var(--text-secondary);">500 Scholar Way, Education District<br>Boston, MA 02115</p>
+                                <p style="color: var(--text-secondary);">500 Scholar Way, Education District<br>Boston,
+                                    MA 02115</p>
                             </div>
                         </div>
                         <div class="contact-info-item">
                             <div style="font-size: 24px; color: var(--primary-accent);">✉️</div>
                             <div>
                                 <h4>Email Us</h4>
-                                <p style="color: var(--text-secondary);">support@medicnurse.com<br>admissions@medicnurse.com</p>
+                                <p style="color: var(--text-secondary);">
+                                    support@medicnurse.com<br>admissions@medicnurse.com</p>
                             </div>
                         </div>
                         <div class="contact-info-item">
@@ -108,23 +132,26 @@
                                 <h4>Call Us</h4>
                                 <p style="color: var(--text-secondary);">+1 (800) 555-PREP<br>Mon-Fri 8am - 8pm EST</p>
                             </div>
-                    </div>
+                        </div>
                         <style>
                             .contact-info-item {
                                 display: flex;
                                 gap: 16px;
                                 margin-bottom: 32px;
                             }
+
                             @media (max-width: 992px) {
                                 .contact-info-item {
                                     flex-direction: column;
                                     align-items: center;
                                     text-align: center;
                                 }
+
                                 .name-fields-grid {
                                     grid-template-columns: 1fr;
                                 }
                             }
+
                             .social-icons-contact a {
                                 display: flex;
                                 align-items: center;
@@ -137,6 +164,7 @@
                                 color: var(--text-secondary);
                                 transition: all 0.3s ease;
                             }
+
                             .social-icons-contact a:hover {
                                 background: var(--primary-accent);
                                 color: white;
@@ -149,16 +177,37 @@
                             <h4 style="margin-bottom: 16px;">Connect With Us</h4>
                             <div class="social-icons-contact" style="display: flex; gap: 12px;">
                                 <a href="#" aria-label="Facebook">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z">
+                                        </path>
+                                    </svg>
                                 </a>
                                 <a href="#" aria-label="Twitter">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path
+                                            d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                                        </path>
+                                    </svg>
                                 </a>
                                 <a href="#" aria-label="Instagram">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                    </svg>
                                 </a>
                                 <a href="#" aria-label="LinkedIn">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path
+                                            d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                        </path>
+                                        <rect x="2" y="9" width="4" height="12"></rect>
+                                        <circle cx="4" cy="4" r="2"></circle>
+                                    </svg>
                                 </a>
                             </div>
                         </div>
@@ -170,16 +219,21 @@
 
     <!-- Green Map Section -->
     <section style="padding: 0; line-height: 0; position: relative;">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2948.846505370395!2d-71.1030043845441!3d42.34149867918809!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e37a1a45bb3e7f%3A0xc3cf9c4e2db5665!2sBoston%20University!5e0!3m2!1sen!2sus!4v1683134606233!5m2!1sen!2sus" width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2948.846505370395!2d-71.1030043845441!3d42.34149867918809!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e37a1a45bb3e7f%3A0xc3cf9c4e2db5665!2sBoston%20University!5e0!3m2!1sen!2sus!4v1683134606233!5m2!1sen!2sus"
+            width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
     </section>
 
     <!-- Study Advisory Support Block -->
     <section style="padding: 100px 0;">
         <div class="container fade-up">
-            <div style="background: var(--card-bg); border: 2px solid var(--highlight-accent); padding: 40px; border-radius: 24px; text-align: center; box-shadow: var(--shadow);">
+            <div
+                style="background: var(--card-bg); border: 2px solid var(--highlight-accent); padding: 40px; border-radius: 24px; text-align: center; box-shadow: var(--shadow);">
                 <div style="font-size: 48px; margin-bottom: 16px;">🎓</div>
                 <h2 style="margin-bottom: 16px;">Need Immediate Study Assistance?</h2>
-                <p style="color: var(--text-secondary); margin-bottom: 24px;">Our tutoring support advisors are available to guide you.</p>
+                <p style="color: var(--text-secondary); margin-bottom: 24px;">Our tutoring support advisors are
+                    available to guide you.</p>
                 <div style="font-size: 32px; font-weight: 600; color: var(--primary-accent);">1-800-555-PREP</div>
             </div>
         </div>
@@ -191,24 +245,43 @@
             <div class="footer-top grid-4">
                 <div class="footer-widget">
                     <a href="index.html" class="nav-brand" style="margin-bottom: 24px; display: inline-flex;">
-                        <div class="nav-brand-icon">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
-                        </div>
-                        <span>Nurse</span>
+                        <img src="assets/images/logo.png" alt="NursePrep Logo" class="nav-brand-img">
+                        <span>Nurse<span class="brand-accent">Prep</span></span>
                     </a>
-                    <p style="color: var(--text-secondary); margin-bottom: 24px;">Empowering future medical professionals to conquer high-stakes licensing exams with clinical confidence.</p>
+                    <p style="color: var(--text-secondary); margin-bottom: 24px;">Empowering future medical
+                        professionals to conquer high-stakes licensing exams with clinical confidence.</p>
                     <div class="social-icons-contact" style="display: flex; gap: 12px;">
                         <a href="#" aria-label="Facebook">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
                         </a>
                         <a href="#" aria-label="Twitter">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                                </path>
+                            </svg>
                         </a>
                         <a href="#" aria-label="Instagram">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
                         </a>
                         <a href="#" aria-label="LinkedIn">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
                         </a>
                     </div>
                 </div>
@@ -247,4 +320,5 @@
 
     <script src="assets/js/main.js"></script>
 </body>
+
 </html>
